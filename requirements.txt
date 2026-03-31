@@ -1,0 +1,5 @@
+# Use a dedicated pyenv virtualenv (see README), then:
+#   pip install -U pip
+#   pip install -e ".[dev]"
+
+-e ".[dev]"

@@ -1,0 +1,61 @@
+{
+  "properties": {
+    "station_id": {
+      "title": "Station Id",
+      "type": "string"
+    },
+    "date": {
+      "format": "date",
+      "title": "Date",
+      "type": "string"
+    },
+    "prcp_mm": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Precipitation in mm; null if missing in source after cleaning.",
+      "title": "Prcp Mm"
+    },
+    "prcp_quality_flag": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Prcp Quality Flag"
+    },
+    "element": {
+      "default": "PRCP",
+      "title": "Element",
+      "type": "string"
+    },
+    "source_row_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Row Id"
+    }
+  },
+  "required": [
+    "station_id",
+    "date"
+  ],
+  "title": "WeatherObservation",
+  "type": "object"
+}

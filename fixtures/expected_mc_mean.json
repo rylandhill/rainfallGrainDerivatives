@@ -1,0 +1,15 @@
+{
+  "params": {
+    "t_days": 120,
+    "lambda_day": 0.25,
+    "gamma_shape": 1.2,
+    "gamma_scale": 4.0,
+    "strike_mm": 80.0,
+    "notional_per_mm": 1.0,
+    "discount_factor": 1.0
+  },
+  "n_paths": 50000,
+  "seed": 12345,
+  "mean_discounted_payoff": 0.21923719493347948,
+  "stderr": 0.008377836347442696
+}

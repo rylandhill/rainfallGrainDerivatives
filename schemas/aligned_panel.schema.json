@@ -1,0 +1,49 @@
+{
+  "description": "Row your alignment iterator should target (trading-day keyed).",
+  "properties": {
+    "date": {
+      "format": "date",
+      "title": "Date",
+      "type": "string"
+    },
+    "prcp_mm": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Prcp Mm"
+    },
+    "price_settle": {
+      "title": "Price Settle",
+      "type": "number"
+    },
+    "is_trading_day": {
+      "default": true,
+      "title": "Is Trading Day",
+      "type": "boolean"
+    },
+    "alignment_note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Alignment Note"
+    }
+  },
+  "required": [
+    "date",
+    "prcp_mm",
+    "price_settle"
+  ],
+  "title": "AlignedPanelRow",
+  "type": "object"
+}
