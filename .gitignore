@@ -40,3 +40,6 @@ notes/
 
 # Docs
 docs/
+
+# Cursor rules
+.cursor/
