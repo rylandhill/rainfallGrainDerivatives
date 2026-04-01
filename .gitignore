@@ -13,6 +13,10 @@ build/
 # pyenv (optional local override)
 .python-version.bak
 
+# Secrets
+.env
+.env.local
+
 # Data (large / secrets)
 data/raw/
 data/processed/
@@ -29,7 +33,8 @@ compile_commands.json
 # IDE / OS
 .DS_Store
 .idea/
-.vscode/
+.vscode/*
+!.vscode/settings.json
 *.swp
 
 # EDA outputs (regenerate)

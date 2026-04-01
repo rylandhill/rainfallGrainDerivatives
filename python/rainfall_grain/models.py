@@ -33,7 +33,7 @@ class FuturesBar(BaseModel):
     close: float | None = None
     settle: float | None = None
     volume: int | None = None
-    vendor: Literal["polygon", "quandl", "other"] = "polygon"
+    vendor: Literal["nasdaq_datalink", "quandl", "polygon", "other"] = "nasdaq_datalink"
 
 
 class AlignedPanelRow(BaseModel):

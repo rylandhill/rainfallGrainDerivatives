@@ -13,8 +13,8 @@ def test_weather_roundtrip() -> None:
 
 
 def test_futures_bar() -> None:
-    b = FuturesBar(symbol="ZC", trade_date=date(2020, 1, 3), settle=450.0, vendor="polygon")
-    assert b.vendor == "polygon"
+    b = FuturesBar(symbol="ZC", trade_date=date(2020, 1, 3), settle=450.0, vendor="nasdaq_datalink")
+    assert b.vendor == "nasdaq_datalink"
 
 
 def test_aligned_panel() -> None:

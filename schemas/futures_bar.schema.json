@@ -82,10 +82,11 @@
       "title": "Volume"
     },
     "vendor": {
-      "default": "polygon",
+      "default": "nasdaq_datalink",
       "enum": [
-        "polygon",
+        "nasdaq_datalink",
         "quandl",
+        "polygon",
         "other"
       ],
       "title": "Vendor",

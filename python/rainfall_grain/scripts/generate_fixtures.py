@@ -46,7 +46,7 @@ def main(argv: list[str] | None = None) -> int:
     price = 600.0 + np.cumsum(rng.normal(0, 1.2, size=m))
     fut = pl.DataFrame(
         {
-            "symbol": ["ZC_CONT"] * m,
+            "symbol": ["ZC"] * m,
             "trade_date": tdates,
             "open": price,
             "high": price + rng.random(m),
@@ -54,7 +54,7 @@ def main(argv: list[str] | None = None) -> int:
             "close": price,
             "settle": price,
             "volume": rng.integers(1000, 10000, size=m),
-            "vendor": ["polygon"] * m,
+            "vendor": ["nasdaq_datalink"] * m,
         }
     )
     fpath = FIXTURES_DIR / "tiny_futures.parquet"
